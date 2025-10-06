@@ -1,0 +1,41 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #f0f0f0;
+}
+
+.container {
+  display: flex;
+  gap: 100px;
+}
+
+.square {
+  width: 300px;
+  height: 300px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.4s ease;
+}
+
+.pink {
+  background-color: rgba(255, 0, 128, 0.8);
+}
+
+.pink:hover {
+  transform: rotate(-20deg) translateX(-20px);
+  opacity: 0.7;
+}
+
+.green {
+  background-color: rgba(0, 200, 0, 0.8);
+  box-shadow: 0 0 0 0 rgba(0, 200, 0, 0.3);
+}
+
+.green:hover {
+  box-shadow:
+    0 0 0 10px rgba(0, 200, 0, 0.3),
+    0 0 0 20px rgba(0, 200, 0, 0.2),
+    0 0 0 30px rgba(0, 200, 0, 0.1);
+}
